@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Voltroll — Free Morph Truck & Energy Ball Physics Racing</title>
+  <meta name="description" content="Voltroll is a free browser physics driving game: blast a monster truck across 50 wild tracks in 5 biomes, morph into an energy ball mid-run, jump stump platforms, collect coins and upgrade your garage. No download, play instantly." />
+  <meta name="keywords" content="voltroll, morph truck game, ball physics game, car transform game, hill driving game, monster truck game, physics racing, free browser game, three.js game, energy ball, no download games, pipygames" />
+  <meta name="theme-color" content="#17301f" />
+  <meta name="author" content="Pipy Games" />
+
+  <!-- Open Graph / 社媒分享预览 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Voltroll — Morph Truck & Energy Ball Physics Racing" />
+  <meta property="og:description" content="Drive a monster truck, morph into an energy ball, jump and roll across 50 tracks in 5 biomes. Free in your browser." />
+  <meta property="og:image" content="assets/images/thumbnail.png" />
+  <meta property="og:url" content="https://pipygames.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Voltroll — Morph Truck Physics Racing" />
+  <meta name="twitter:description" content="Morph truck to energy ball, jump and roll across 50 wild tracks. Play free in your browser." />
+  <meta name="twitter:image" content="assets/images/thumbnail.png" />
+
+  <link rel="icon" href="assets/images/emblem.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/images/emblem.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="src/sdk/sdk-styles.css" />
+</head>
+<body>
+  <!-- 3D 画布 -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- 所有 DOM 界面由 src/ui/ui.js 生成 -->
+  <div id="ui"></div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./lib/three.module.js"
+    }
+  }
+  </script>
+
+  <!-- 公共 SDK：必须早于游戏模块加载（window.GameSDK / window.SDK_CONFIG） -->
+  <script src="src/sdk/sdk.config.js"></script>
+  <script src="src/sdk/gamesdk.js"></script>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
